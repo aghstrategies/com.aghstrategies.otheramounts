@@ -184,5 +184,4 @@ function otheramounts_civicrm_navigationMenu(&$menu) {
     'operator' => 'OR',
     'separator' => 0,
   ));
-  _otheramounts_civix_navigationMenu($menu);
 } // */
